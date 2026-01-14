@@ -1,0 +1,7 @@
+{
+  "name": "逐字稿工具",
+  "description": "A high-performance audio transcription tool that converts voice recordings into accurate Traditional Chinese and English text using the latest Gemini AI models.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
